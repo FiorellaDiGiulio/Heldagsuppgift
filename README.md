@@ -1,2 +1,2 @@
-# Heldagsuppgift
+# Whack-A-Mole
 Heldagsuppgift
